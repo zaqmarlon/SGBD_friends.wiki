@@ -13,8 +13,3 @@ O **design de algoritmos e dados**, também chamado de design detalhado, tem por
 **Design da arquitetura:**
 
 **Design de algoritmos e dados:**
-
-_Referências:_
-
-_Notas de aula de Engenharia de Software                              (C) Jair C Leite, 2000_ - 
-[Texto completo](https://www.dimap.ufrn.br/~jair/ES/c2.html)
